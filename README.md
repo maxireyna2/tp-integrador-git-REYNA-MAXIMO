@@ -17,7 +17,7 @@ Aplicar de forma integrada el versionado local con Git, el trabajo con ramas, la
 - Configuración e inicio: `git config`, `git init`, `git status`
 - Registro y staging: `git add`, `git commit`, `git reset`, `git log`
 - Ramas e integración: `git branch`, `git switch`, `git checkout`, `git merge`
-- Repositorio remoto: `git remote`, `git push`
+- Repositorio remoto: `git remote`, `git push`, `git clone`, `git pull`
 
 ## Autor
 - Maximo Reyna
